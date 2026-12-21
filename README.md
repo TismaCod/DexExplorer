@@ -20,6 +20,12 @@ A modified version of Dex Explorer 5.0.2 with a reliable Insert Object menu and 
 - Context menus are kept within the screen bounds, including on smaller screens.
 - Improved menu close handling to prevent outdated input events from hiding a newly opened menu.
 
+## Usage
+
+For authorized development and testing only. Review the source and verify the revision before testing in an isolated Roblox environment that you own. This project is not a standard Roblox Studio plugin.
+
+Keep test changes separate from production data.
+
 ## Notes
 
 The history is session-only and tracks edits made through DexExplorer. It cannot undo changes made by the server or other scripts, and some locked or externally destroyed instances may not be restorable.
