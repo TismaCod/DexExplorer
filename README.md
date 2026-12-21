@@ -22,9 +22,9 @@ A modified version of Dex Explorer 5.0.2 with a reliable Insert Object menu and 
 
 ## Usage
 
-For authorized development and testing only. Review the source and verify the revision before testing in an isolated Roblox environment that you own. This project is not a standard Roblox Studio plugin.
-
-Keep test changes separate from production data.
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TismaCod/RemoteInspector/refs/heads/main/RemoteInspector.luau"))()
+```
 
 ## Notes
 
