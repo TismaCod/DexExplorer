@@ -23,7 +23,7 @@ A modified version of Dex Explorer 5.0.2 with a reliable Insert Object menu and 
 ## Usage
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/TismaCod/RemoteInspector/refs/heads/main/RemoteInspector.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TismaCod/DexExplorer/refs/heads/main/DexExplorerEnhanced.lua"))()
 ```
 
 ## Notes
